@@ -27,8 +27,7 @@
 Thunks are the recommended middleware for basic Redux side effects logic, including complex synchronous logic that needs access to the store, and simple async logic like AJAX requests.
 
 ## References
-**Following are a few references that I took while developing my MERN stack project:**
-<br>
+**Following are a few references that I took while developing my MERN stack project:** <br> 
 **Udemy Courses** <br>
 * udemy.com/course/mern-stack-job-portal-app-react-redux-node-mongo-2021/
 * https://www.udemy.com/course/the-complete-web-development-bootcamp/
