@@ -28,13 +28,14 @@ Thunks are the recommended middleware for basic Redux side effects logic, includ
 
 ## References
 **Following are a few references that I took while developing my MERN stack project:** <br> 
-**Udemy Courses** <br>
-* udemy.com/course/mern-stack-job-portal-app-react-redux-node-mongo-2021/
-* https://www.udemy.com/course/the-complete-web-development-bootcamp/
-<br>**YouTube**<br>
-* https://www.youtube.com/watch?v=1oU_YGhT7ck
-* www.youtube.com/playlist?list=PLwGdqUZWnOp3aROg4wypcRhZqJG3ajZWJ
-<br>**Official Documentations**<br>
-* https://reactjs.org/docs/getting-started.html
-* https://ant.design/docs/react/introduce
+
+- **Udemy Courses** <br>
+   * https://www.udemy.com/course/mern-stack-job-portal-app-react-redux-node-mongo-2021/
+   * https://www.udemy.com/course/the-complete-web-development-bootcamp/
+- **YouTube**<br>
+   * https://www.youtube.com/watch?v=1oU_YGhT7ck
+   * www.youtube.com/playlist?list=PLwGdqUZWnOp3aROg4wypcRhZqJG3ajZWJ
+- **Official Documentations**<br>
+   * https://reactjs.org/docs/getting-started.html
+   * https://ant.design/docs/react/introduce
 
